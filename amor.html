@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O seu guia astral">
+    <link rel="icon" type="image/png" sizes="16x16"
+      href="imagens/transferir.png">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    <title>AstroGuia - Seu Guia para o Universo</title>
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
+
+    <style>
+    img {
+      transition: transform 0.5s;
+    }
+  
+    img:hover {
+      transform: scale(1.5);
+    }
+  </style>
+  </head>
+  <body>
+
+    <script>
+  function checkloveper(){
+ 
+   var name = document.getElementById('name').value;
+   var lname = document.getElementById('lname').value;
+ 
+   if(name == ""){
+    alert('Por favor, digite seu nome');
+   }else if (name.length <=2 ) {
+    alert('Min lenght is 3')
+   }else if(!isNaN(name)){
+    alert('Numbers are not allowed');
+   }
+ 
+   else if(lname == ""){
+    alert('Por favor, digite o nome do seu amor');
+   }else if (lname.length <=2 ) {
+    alert('Min lenght is 3')
+   }else if(!isNaN(lname)){
+    alert('Numbers are not allowed');
+   }
+   else{
+   var lovdata = Math.random() * 100;
+   lovdata = Math.floor(lovdata);
+   document.getElementById('lovevalue').value = lovdata + "%"; 
+   }
+   
+  }
+ </script>
+    <header>
+      <div id="area-cabecalho">
+        <div id="area-logo">
+          <a href="index.html">
+            <img src="imagens/Astroguia.png" alt="Logo">
+          </a>
+        </div>
+        <div id="area-menu">
+          <a href="index.html">Home</a>
+          <a href="amor.html">Amor</a>
+          <a href="mapaastral.html">Mapa Astral</a>
+          <a href="quizes.html">Quizes</a>
+          <a href="login.html">Login</a>
+          <a href="signos.html">Signos</a>
+        </div>
+      </div>
+    </header>
+    <div id="area-principal">
+      <div id="area-postagens">
+        <div class="colunas">
+          <div class="postagem">
+            <h2>O Amor No Mundo Da Astrologia</h2>
+            <div id="imagem-inicial-amor">
+              <img src="imagens\telescopio.png" alt="amor na astrologia" width="300">
+            </div>
+            <br>
+            <p>A astrologia, com sua rica tapeçaria de símbolos e significados,
+              tem sido por séculos uma companheira fiel
+              na jornada do amor. Ao desvendar os mistérios do céu, ela nos
+              oferece insights profundos sobre as dinâmicas
+              relacionais, as compatibilidades e os desafios que podem surgir ao
+              longo de um romance.</p>
+            <p>LCada signo zodiacal carrega consigo uma energia única que
+              influencia a forma como amamos e nos
+              relacionamos com os outros. Os signos de fogo, por exemplo, são
+              conhecidos por sua paixão intensa e
+              impulsividade, enquanto os signos de terra buscam estabilidade e
+              segurança nas relações. Os signos de ar
+              valorizam a comunicação e a intelectualidade, enquanto os signos
+              de água são profundos e emocionais.</p>
+            <p>Além dos signos, os planetas também desempenham um papel crucial
+              na astrologia do amor. Vênus, o planeta do
+              amor e da beleza, revela nossos valores e desejos em um
+              relacionamento. Marte, por sua vez, indica nossa
+              energia sexual e a forma como expressamos nossos desejos. A Lua,
+              símbolo de nossas emoções e necessidades
+              emocionais, influencia a forma como buscamos segurança e conexão
+              em um relacionamento.</p>
+            <p>O mapa astral de uma pessoa, que é como uma fotografia do céu no
+              momento do seu nascimento, pode revelar
+              muito sobre suas tendências amorosas. Ao analisar a posição dos
+              planetas e signos nesse mapa, é possível
+              identificar padrões recorrentes em seus relacionamentos, bem como
+              os desafios que podem surgir.</p>
+            <p>A astrologia não apenas nos ajuda a entender a nós mesmos, mas
+              também a compreender nossos parceiros. Ao
+              comparar os mapas astrais de duas pessoas, é possível identificar
+              as áreas de compatibilidade e as áreas
+              onde podem surgir conflitos. Essa compreensão pode ser uma
+              ferramenta valiosa para construir relacionamentos
+              mais fortes e duradouros.</p>
+            <p>É importante ressaltar que a astrologia não determina o destino
+              de um relacionamento. Ela oferece insights
+              e perspectivas, mas a construção de um amor duradouro depende do
+              esforço e do compromisso de ambos os
+              parceiros. A astrologia pode ser uma ferramenta útil para a
+              autoconsciência e o crescimento pessoal, mas não
+              deve ser vista como uma receita mágica para o sucesso amoroso</p> 
+              <p>Para entender a compatibilidade entre duas pessoas, os
+                astrólogos recorrem à sinastria, que consiste
+                na comparação dos mapas astrais de duas pessoas. Ao analisar as
+                interações entre os planetas e casas de um
+                mapa e outro, é possível identificar as áreas de afinidade e os
+                potenciais desafios em um relacionamento.
+                A
+                sinastria pode revelar se há uma conexão profunda e duradoura
+                entre os parceiros, ou se a relação pode ser
+                mais desafiadora.</p>
+              <p>A astrologia também nos ajuda a compreender como os
+                relacionamentos evoluem ao longo do tempo. Trânsitos
+                planetários, que são os movimentos dos planetas pelo zodíaco,
+                podem afetar a dinâmica de um
+                relacionamento. Por exemplo, um trânsito de Saturno pode trazer
+                desafios e responsabilidades para o casal,
+                enquanto um trânsito de Júpiter pode expandir e aprofundar a
+                conexão. Ao acompanhar os trânsitos, podemos
+                nos preparar para os diferentes ciclos de um relacionamento e
+                tomar decisões mais conscientes.</p>
+              <p>Em última análise, o amor é uma jornada complexa e
+                multifacetada. A astrologia pode nos oferecer um mapa
+                para navegar por esse território desconhecido, mas a experiência
+                do amor é única e individual para cada um
+                de nós. Ao abraçar a sabedoria ancestral da astrologia e
+                combiná-la com a nossa própria intuição, podemos
+                construir relacionamentos mais profundos, significativos e
+                gratificantes.</p>
+            <input type="checkbox" id="leiamaisbotao">
+            <div id="leia-mais">
+             
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2>Calculando o Amor</h2>
+      <br>
+      <div class="card w-50 m-auto text-center">
+        <div class="card-header text-white"
+          style="background-color: rgb(62, 5, 87);">CALCULADORA DO AMOR</div>
+        <div class="card-body">
+          <form class="d-flex flex-column align-items-center w-75 m-auto">
+            <div class="form-group w-100">
+              <input type="text" class="form-control text-center"
+                placeholder="SEU NOME" id="name">
+            </div>
+            <div class="pl-4 pr-4">
+              <span> + </span>
+            </div>
+            <div class="form-group w-100">
+              <input type="text" class="form-control text-center"
+                placeholder="NOME DO CRUSH" id="lname">
+            </div>
+          </form>
+          <br>
+          <div class="w-100 d-flex justify-content-center">
+            <button class="btn btn-success"
+              style="background-color: rgb(62, 5, 87);"
+              onclick="checkloveper()">CLIQUE</button>
+          </div>
+          <br>
+          <div>
+            <input type="text" name placeholder="%"
+              class="form-control text-center w-25 m-auto" id="lovevalue">
+          </div>
+        </div>
+        <div class="card-footer">Boa sorte no amor!!!</div>
+      </div>
+      <br>
+      <footer>
+        <div
+          style="background-color:#33333300; color:white; padding:20px; text-align:center;">
+          <div
+            style="max-width:1200px; margin:auto; display:flex; justify-content:space-between; flex-wrap:wrap;">
+            <div style="flex: 1; min-width:200px; margin:10px;">
+              <h3>Contato</h3>
+              <p>Telefone: (47) 98467-3159</p>
+              <p>Email: contato@astroguia.com</p>
+            </div>
+            <div style="flex: 1; min-width:200px; margin:10px;">
+              <h3>Sobre Nós</h3>
+              <p>AstroGuia - Seu Guia para o Universo</p>
+              <p>&copy; 2024 Todos os direitos reservados</p>
+            </div>
+            <div style="flex: 1; min-width:200px; margin:10px;">
+              <h3>Equipe</h3>
+              <p>Criado por:</p>
+              <p>
+                <a href="https://www.instagram.com/asabrinandrade/"
+                  target="_blank" style="color:white;">Sabrina De Andrade</a>,
+                  <a href="https://www.instagram.com/taci.steuck/" target="_blank" style="color:white;">Taciane Steuck</a>,
+                <br>
+                <a href="https://github.com/ArthurMachadoWeb/" target="_blank" style="color:white;">Arthur de Lima</a>, 
+                <a href="https://www.instagram.com/lucas.grasssi/" target="_blank"
+                  style="color:white;">Lucas Hasse</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
